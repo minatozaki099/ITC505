@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 6 - Coin Toss Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- HEADER -->
+        <header>
+            <h1>Coin Toss Simulator</h1>
+            <p>Try your luck!</p>
+        </header>
+
+        <!-- MENU SIDEBAR -->
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Projects</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+
+        <!-- MAIN CONTENT -->
+        <main>
+            <h2>Flip the Coin!</h2>
+            <img id="coinImage" src="https://upload.wikimedia.org/wikipedia/commons/1/1e/US_One_Cent_Obv.png" alt="Coin" width="150">
+            <br>
+            <button id="flipButton">Toss Coin</button>
+            <p id="resultText">Press the button to see Heads or Tails!</p>
+        </main>
+
+        <!-- ADVERTISEMENT -->
+        <aside>
+            <a href="https://www.amazon.com/s?k=coin+collection" target="_blank">
+                <img src="https://m.media-amazon.com/images/I/71D5RuwF3eL._AC_UL320_.jpg" alt="Coin Collection" width="200">
+            </a>
+        </aside>
+
+        <!-- FOOTER -->
+        <footer>
+            <h3>Addendum</h3>
+            <p>
+                <strong>Problem Solved:</strong> A simple coin toss simulator that randomly displays "Heads" or "Tails" when you click a button.<br>
+                <strong>How I Solved It:</strong> I used JavaScript's <code>Math.random()</code> function to generate random results. Each click event changes the image and text.<br>
+                <strong>Difficulties:</strong> Initially, I had issues updating the image dynamically. I solved it by setting the <code>src</code> attribute directly in the click event handler.
+            </p>
+
+            <p>Last updated:
+                <span id="lastModified"></span>
+            </p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+
+    <script>
+        var x = document.lastModified;
+        document.getElementById('lastModified').textContent = x;
+    </script>
+</body>
+</html>
